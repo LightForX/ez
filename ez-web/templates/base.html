@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}ez-web - Simple Website Onboarding{% endblock %}</title>
+    <meta name="description" content="{% block meta_description %}ez-web builds simple, SEO-ready websites and lead forms for service businesses. Get a professional site, CRM integration, and follow-up tools — done for you.{% endblock %}">
+    <link rel="canonical" href="{{ request.base_url }}">
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='images/favicon.svg') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo" aria-label="ez-web">
+                <span class="ez">ez</span><span class="web">-web</span>
+            </a>
+            {% set current_path = request.path %}
+            <ul class="nav-links">
+                <li><a href="/" {% if current_path == '/' %}class="active"{% endif %}>Product</a></li>
+                <li><a href="/pricing" {% if current_path == '/pricing' %}class="active"{% endif %}>Pricing</a></li>
+                <li><a href="/examples" {% if current_path.startswith('/examples') %}class="active"{% endif %}>Examples</a></li>
+                <li class="nav-item-dropdown">
+                    <button class="nav-dropdown-toggle {% if current_path in ['/services', '/crm-integration', '/seo', '/google-ads', '/automations'] %}active{% endif %}" type="button" aria-haspopup="true" aria-expanded="false">
+                        <span>Solutions</span>
+                        <i class="fas fa-chevron-down nav-dropdown-icon" aria-hidden="true"></i>
+                    </button>
+                    <div class="nav-dropdown-menu" role="menu">
+                        <a href="/services" {% if current_path == '/services' %}class="active"{% endif %} role="menuitem">Overview</a>
+                        <a href="/crm-integration" {% if current_path == '/crm-integration' %}class="active"{% endif %} role="menuitem">CRM Integration</a>
+                        <a href="/seo" {% if current_path == '/seo' %}class="active"{% endif %} role="menuitem">SEO</a>
+                        <a href="/google-ads" {% if current_path == '/google-ads' %}class="active"{% endif %} role="menuitem">Google Ads</a>
+                        <a href="/automations" {% if current_path == '/automations' %}class="active"{% endif %} role="menuitem">Automations &amp; Workflows</a>
+                    </div>
+                </li>
+            </ul>
+            <div class="nav-cta">
+                <a href="/book-call" class="btn btn-primary">Book a Call</a>
+            </div>
+    </div>
+</nav>
+
+    <main class="page-content">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo" aria-label="ez-web">
+                    <span class="ez">ez</span><span class="web">-web</span>
+                </div>
+                <p>Websites, leads, and follow-up — done for you.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Product</h3>
+                <ul>
+                    <li><a href="/services#websites">Website Design</a></li>
+                    <li><a href="/services#forms">Lead Forms</a></li>
+                    <li><a href="/services#integrations">CRM / Spreadsheet Integrations</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="/pricing">Pricing</a></li>
+                    <li><a href="/book-call">Book a Call</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="/download/website-guide.pdf" download="ez-web-website-guide.pdf">Free Guide (PDF)</a></li>
+                    <li><a href="/seo">SEO Checklist</a></li>
+                    <li><a href="/google-ads">Google Ads</a></li>
+                    <li><a href="/google-review">Google Review Page</a></li>
+                    <li><a href="/privacy">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 ez-web. All rights reserved. | <a href="/privacy">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+<!-- Free Quote Popup -->
+<div id="quotePopup" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0, 0, 0, 0.6); z-index: 10000; align-items: center; justify-content: center;">
+    <div style="background: white; padding: 40px; max-width: 500px; width: 90%; margin: 20px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); position: relative; border: 2px solid var(--primary-blue);">
+        <button id="closePopup" style="position: absolute; top: 10px; right: 10px; background: none; border: none; font-size: 28px; color: #666; cursor: pointer; padding: 0; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; line-height: 1;">&times;</button>
+        <div style="text-align: center;">
+            <h3 style="font-size: 24px; font-weight: 600; color: var(--text-primary); margin-bottom: 12px; margin-top: 0;">Want to Learn More?</h3>
+            <p style="font-size: 16px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px;">Schedule a quick call — no commitments, just a friendly conversation about your website needs.</p>
+            <a href="/book-call" class="btn btn-primary" style="display: inline-block; padding: 14px 32px; font-size: 16px; font-weight: 600; text-decoration: none;">Book a Call</a>
+        </div>
+    </div>
+</div>
+
+<style>
+#quotePopup {
+    display: none;
+}
+
+#closePopup:hover {
+    color: #000;
+}
+</style>
+
+<script>
+// Simple nav dropdown toggle for Solutions (click support on touch devices)
+(function() {
+    const dropdown = document.querySelector('.nav-item-dropdown');
+    if (!dropdown) return;
+    const toggle = dropdown.querySelector('.nav-dropdown-toggle');
+    if (!toggle) return;
+
+    toggle.addEventListener('click', function(e) {
+        e.preventDefault();
+        const isOpen = dropdown.classList.contains('nav-open');
+        dropdown.classList.toggle('nav-open', !isOpen);
+        toggle.setAttribute('aria-expanded', String(!isOpen));
+    });
+
+    document.addEventListener('click', function(e) {
+        if (!dropdown.contains(e.target)) {
+            dropdown.classList.remove('nav-open');
+            toggle.setAttribute('aria-expanded', 'false');
+        }
+    });
+})();
+
+(function() {
+    // Check if popup has been shown before in this session
+    const popupShownKey = 'ezweb_popup_shown';
+    if (localStorage.getItem(popupShownKey) === 'true') {
+        return; // Don't show popup if it's already been shown
+    }
+    
+    function showPopup() {
+        const popup = document.getElementById('quotePopup');
+        if (popup) {
+            popup.style.display = 'flex';
+            // Mark as shown in localStorage
+            localStorage.setItem(popupShownKey, 'true');
+        }
+    }
+    
+    function hidePopup() {
+        const popup = document.getElementById('quotePopup');
+        if (popup) {
+            popup.style.display = 'none';
+        }
+    }
+    
+    // Close button
+    const closeBtn = document.getElementById('closePopup');
+    if (closeBtn) {
+        closeBtn.addEventListener('click', hidePopup);
+    }
+    
+    // Close on background click
+    const popup = document.getElementById('quotePopup');
+    if (popup) {
+        popup.addEventListener('click', function(e) {
+            if (e.target === popup) {
+                hidePopup();
+            }
+        });
+    }
+    
+    // Show popup after 15 seconds
+    setTimeout(function() {
+        showPopup();
+    }, 15000);
+})();
+
+(function() {
+    /* Scroll-triggered slide-in animations on every page (like product/landing) */
+    function runAnimations() {
+        var sections = document.querySelectorAll('.page-content > section');
+        var animateEls = document.querySelectorAll('.animate-on-scroll');
+        var toObserve = [];
+        sections.forEach(function(el) { toObserve.push(el); });
+        animateEls.forEach(function(el) { toObserve.push(el); });
+        if (toObserve.length === 0) return;
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, { rootMargin: '0px 0px -40px 0px', threshold: 0.05 });
+        toObserve.forEach(function(el) {
+            if (!el.classList.contains('animated')) observer.observe(el);
+        });
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', runAnimations);
+    } else {
+        runAnimations();
+    }
+})();
+</script>
+</body>
+</html>

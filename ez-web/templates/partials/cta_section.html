@@ -1,0 +1,12 @@
+{# Reusable CTA section (blue gradient) #}
+<section class="cta-section">
+    <div class="cta-section-wave" aria-hidden="true"></div>
+    <div class="cta-content">
+        <h2>{{ cta_title|default('Ready to get started?') }}</h2>
+        <p>{{ cta_subtitle|default('Book a call to align on scope, timeline, and integrations.') }}</p>
+        <div class="hero-buttons">
+            <a href="{{ cta_primary_href|default('/book-call') }}" class="btn btn-white">{{ cta_primary_label|default('Book a Call') }}</a>
+        </div>
+    </div>
+</section>
+

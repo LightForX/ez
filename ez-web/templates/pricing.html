@@ -1,0 +1,487 @@
+{% extends "base.html" %}
+
+{% block title %}Pricing - ez-web{% endblock %}
+{% block meta_description %}Simple, transparent pricing. One-time setup, then hassle-free hosting and updates. Display, Starter, Growth, and Enterprise plans. SMS billed at cost. Cancel anytime.{% endblock %}
+
+{% block content %}
+<section class="pricing-hero">
+    <div class="pricing-hero-bg" aria-hidden="true"></div>
+    <div class="hero-wave-bottom" aria-hidden="true"></div>
+    <div class="container">
+        <div class="pricing-hero-inner">
+            <span class="pricing-hero-pill"><i class="fas fa-tag"></i> Pricing</span>
+            <h1 class="pricing-hero-title">Simple, Transparent Pricing</h1>
+            <p class="pricing-hero-subtitle">We build your site once, then keep it live. One-time setup, then hassle-free hosting and updates. No surprises.</p>
+            <p class="pricing-hero-note">SMS usage billed at cost. Cancel anytime.</p>
+        </div>
+    </div>
+</section>
+
+<section class="pricing-main">
+    <div class="pricing-main-bg" aria-hidden="true"></div>
+    <div class="container">
+        <div class="pricing-main-inner">
+            <div style="background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 2px solid #fbbf24; border-radius: 16px; padding: 20px 28px; margin-bottom: 32px; max-width: 900px; margin-left: auto; margin-right: auto; text-align: center;">
+                <p style="margin: 0; font-size: 17px; font-weight: 600; color: #d97706; line-height: 1.5;">All sites are protected from DDoS, encrypted, and secure — because we use Cloudflare.</p>
+            </div>
+            <div style="background: rgba(30, 144, 255, 0.08); border: 1px solid rgba(30, 144, 255, 0.35); border-radius: 12px; padding: 16px 24px; margin-bottom: 32px; max-width: 900px; margin-left: auto; margin-right: auto; text-align: center;">
+                <p style="margin: 0; font-size: 16px; color: var(--text-primary); line-height: 1.6;"><strong>Optional pay-per-text</strong> — 1,000 texts for $8.30/month. Not required, but it greatly improves lead quality as leads come in.</p>
+            </div>
+            <div style="background: rgba(34, 197, 94, 0.08); border: 1px solid rgba(34, 197, 94, 0.35); border-radius: 12px; padding: 16px 24px; margin-bottom: 32px; max-width: 900px; margin-left: auto; margin-right: auto; text-align: center;">
+                <p style="margin: 0; font-size: 16px; color: var(--text-primary); line-height: 1.6;"><strong>After the job is done</strong> — we’ll run a demo with you showing the pipeline, forms, CRM integration, and everything working.</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Display Plan -->
+                <div class="pricing-card">
+                    <h2 style="font-size: 32px; font-weight: 700; color: var(--text-primary); margin-bottom: 16px;">Display</h2>
+                    <div style="display: flex; align-items: baseline; margin-bottom: 8px;">
+                        <div style="font-size: 56px; font-weight: 700; color: var(--text-primary);">$40</div>
+                        <div style="font-size: 20px; color: var(--text-secondary); margin-left: 8px;">/month</div>
+                    </div>
+                    <div style="background: rgba(30, 144, 255, 0.1); color: var(--primary-blue); padding: 12px 16px; border-radius: 12px; font-size: 15px; font-weight: 600; margin-bottom: 16px; text-align: center;">$125 one-time setup</div>
+                    <p style="color: var(--text-secondary); font-size: 17px; line-height: 1.7; margin-bottom: 8px; font-weight: 500;">A beautiful up to 3 page site for restaurants, shops, or anyone who just needs an online presence — no forms or lead collection.</p>
+                    <ul class="pricing-card-list">
+                        <li><i class="fas fa-check"></i><span>Up to 3 aesthetic pages</span></li>
+                        <li><i class="fas fa-check"></i><span>Perfect for menus, hours, location</span></li>
+                        <li><i class="fas fa-check"></i><span>Basic SEO</span></li>
+                        <li><i class="fas fa-check"></i><span>Website hosting &amp; management</span></li>
+                        <li><i class="fas fa-minus"></i><span>No forms or lead capture</span></li>
+                    </ul>
+                    <a href="/book-call" class="btn btn-secondary btn-block pricing-card-btn">Get Started</a>
+                </div>
+
+                <!-- Starter Plan -->
+                <div class="pricing-card pricing-card-featured">
+                    <div style="position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, #1a7fe8 0%, var(--primary-blue) 45%, var(--primary-blue-dark) 100%); color: white; padding: 8px 24px; border-radius: 20px; font-size: 14px; font-weight: 600; white-space: nowrap;">Most Popular</div>
+                    <h2 style="font-size: 32px; font-weight: 700; color: var(--text-primary); margin-bottom: 16px; margin-top: 16px;">Starter</h2>
+                    <div style="display: flex; align-items: baseline; margin-bottom: 8px;">
+                        <div style="font-size: 56px; font-weight: 700; color: var(--text-primary);">$89</div>
+                        <div style="font-size: 20px; color: var(--text-secondary); margin-left: 8px;">/month</div>
+                    </div>
+                    <div style="background: rgba(30, 144, 255, 0.1); color: var(--primary-blue); padding: 12px 16px; border-radius: 12px; font-size: 15px; font-weight: 600; margin-bottom: 16px; text-align: center;">$300 one-time setup</div>
+                    <p style="color: var(--text-secondary); font-size: 17px; line-height: 1.7; margin-bottom: 8px; font-weight: 500;">All the fundamentals you need to get started and capture leads.</p>
+                    <ul class="pricing-card-list">
+                        <li><i class="fas fa-check"></i><span>Up to 7 pages</span></li>
+                        <li><i class="fas fa-check"></i><span>Basic SEO optimization</span></li>
+                        <li><i class="fas fa-check"></i><span>HubSpot integration (free CRM) included</span></li>
+                        <li><i class="fas fa-check"></i><span>Google Sheets integration included</span></li>
+                        <li><i class="fas fa-check"></i><span>Send messages to leads (SMS)</span></li>
+                        <li><i class="fas fa-check"></i><span>Website Hosting & Management</span></li>
+                        <li><i class="fas fa-check"></i><span>Google Pixel included — get Google Ads up and running instantly</span></li>
+                        <li><i class="fas fa-check"></i><span>Lead Capture Forms</span></li>
+                    </ul>
+                    <a href="/book-call" class="btn btn-primary btn-block pricing-card-btn pricing-card-btn-primary">Get Started</a>
+                </div>
+                
+                <!-- Growth Plan -->
+                <div class="pricing-card">
+                    <h2 style="font-size: 32px; font-weight: 700; color: var(--text-primary); margin-bottom: 16px;">Growth</h2>
+                    <div style="display: flex; align-items: baseline; margin-bottom: 8px;">
+                        <div style="font-size: 56px; font-weight: 700; color: var(--text-primary);">$149</div>
+                        <div style="font-size: 20px; color: var(--text-secondary); margin-left: 8px;">/month</div>
+                    </div>
+                    <div style="background: rgba(30, 144, 255, 0.1); color: var(--primary-blue); padding: 12px 16px; border-radius: 12px; font-size: 15px; font-weight: 600; margin-bottom: 16px; text-align: center;">$500 one-time setup</div>
+                    <p style="color: var(--text-secondary); font-size: 17px; line-height: 1.7; margin-bottom: 8px; font-weight: 500;">For businesses that want to rank on Google and be competitive with other companies.</p>
+                    <ul class="pricing-card-list">
+                        <li><i class="fas fa-check"></i><span><strong>Everything in Starter</strong> (including HubSpot &amp; Google Sheets)</span></li>
+                        <li><i class="fas fa-check"></i><span>As many pages as your business needs</span></li>
+                        <li><i class="fas fa-check"></i><span>Every page SEO-optimized</span></li>
+                        <li><i class="fas fa-check"></i><span>2 content or section changes per month</span></li>
+                    </ul>
+                    <a href="/book-call" class="btn btn-secondary btn-block pricing-card-btn">Get Started</a>
+                </div>
+                
+            </div>
+
+            <!-- Custom Solutions -->
+            <div class="pricing-custom-card">
+                <div class="pricing-custom-header">
+                    <span class="pricing-custom-badge"><i class="fas fa-wrench"></i> Custom</span>
+                    <div class="pricing-custom-price">
+                        <span class="pricing-custom-amount">???</span>
+                        <span class="pricing-custom-period">/month</span>
+                    </div>
+                    <h2 class="pricing-custom-title">Need Something More Custom?</h2>
+                    <p class="pricing-custom-intro">Not every business fits into a standard website package. If your company needs proprietary tools, internal dashboards, automation, or AI integrations — we build custom systems tailored exactly to how you operate.</p>
+                </div>
+                <div class="pricing-custom-body">
+                    <p class="pricing-custom-examples-label">Examples of what we build:</p>
+                    <ul class="pricing-custom-list">
+                        <li><i class="fas fa-check"></i> Custom client / staff dashboards</li>
+                        <li><i class="fas fa-check"></i> Internal tools for managing operations</li>
+                        <li><i class="fas fa-check"></i> AI agents for customer support, lead qualification, or data entry</li>
+                        <li><i class="fas fa-check"></i> Workflow automation between your apps (CRM, email, payments, forms, etc.)</li>
+                        <li><i class="fas fa-check"></i> Custom portals for clients, members, or teams</li>
+                        <li><i class="fas fa-check"></i> API integrations with third-party services</li>
+                        <li><i class="fas fa-check"></i> Data tracking, reporting, and analytics systems</li>
+                        <li><i class="fas fa-check"></i> Lead management systems built specifically for your sales process</li>
+                        <li><i class="fas fa-check"></i> Private admin panels to control your entire site/network</li>
+                        <li><i class="fas fa-check"></i> Anything that doesn't fit into a template website</li>
+                    </ul>
+                    <p class="pricing-custom-cta-text">If your needs go beyond a typical website, we can design and build a fully custom solution around your business.</p>
+                    <a href="/book-call" class="btn btn-primary pricing-custom-btn">
+                        <i class="fas fa-paper-plane"></i> Book a call for a custom quote
+                    </a>
+                </div>
+            </div>
+            
+            <div class="pricing-footer">
+                <p class="pricing-footer-text">One build, then ongoing hosting and support. When we’re done, you get a demo of the full pipeline and everything working. Tell us what you need and we'll scope it on a call.</p>
+                <a href="/book-call" class="btn btn-secondary pricing-footer-btn">Book a Call</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% set cta_title = 'Ready to get started?' %}
+{% set cta_subtitle = 'Book a call to align on scope, timeline, and your plan.' %}
+{% include "partials/cta_section.html" %}
+
+<style>
+/* —— Pricing: solutions-style hero & main —— */
+.pricing-hero {
+    position: relative;
+    padding: 88px 0 80px;
+    color: #fff;
+    overflow: hidden;
+}
+.pricing-hero-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #1a7fe8 0%, var(--primary-blue) 45%, var(--primary-blue-dark) 100%);
+    z-index: 0;
+}
+.pricing-hero-bg::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,0.06) 0%, transparent 50%),
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(255,255,255,0.15), transparent),
+        url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z' fill='%23ffffff' fill-opacity='0.03'/%3E%3C/g%3E%3C/svg%3E");
+    z-index: 1;
+}
+.pricing-hero .container { position: relative; z-index: 2; }
+.pricing-hero-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+}
+.pricing-hero-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+.pricing-hero-title {
+    font-size: clamp(36px, 5vw, 52px);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 24px rgba(0,0,0,0.15);
+}
+.pricing-hero-subtitle {
+    font-size: 18px;
+    line-height: 1.65;
+    opacity: 0.95;
+    max-width: 560px;
+    margin: 0 auto;
+}
+.pricing-hero-note {
+    font-size: 16px;
+    opacity: 0.9;
+    margin-top: 16px;
+    margin-bottom: 0;
+}
+
+.pricing-main {
+    position: relative;
+    padding: 72px 0 80px;
+}
+.pricing-main-bg {
+    position: absolute;
+    inset: 0;
+    background: #ffffff;
+    z-index: 0;
+}
+.pricing-main .container { position: relative; z-index: 1; }
+.pricing-main-inner { max-width: 1200px; margin: 0 auto; }
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-bottom: 48px;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.pricing-card {
+    position: relative;
+    background: var(--bg-white);
+    padding: 48px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06), 0 0 0 1px rgba(30, 144, 255, 0.02);
+    transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.28s ease, border-color 0.2s ease;
+}
+.pricing-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(30, 144, 255, 0.08);
+    border-color: rgba(30, 144, 255, 0.15);
+}
+.pricing-card-featured {
+    border: 2px solid var(--primary-blue);
+}
+
+/* Green circle checkmarks (matches solutions page) */
+.pricing-card-list {
+    list-style: none;
+    margin: 0 0 32px 0;
+    padding: 0;
+}
+.pricing-card-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    font-size: 16px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    border-bottom: 1px solid var(--border-color);
+}
+.pricing-card-list li:last-child {
+    border-bottom: none;
+}
+.pricing-card-list li i.fa-check,
+.pricing-card-list li i.fa-minus {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.pricing-card-list li i.fa-check {
+    background: rgba(34, 197, 94, 0.12);
+    color: #16a34a;
+    font-size: 10px;
+}
+.pricing-card-list li i.fa-minus {
+    background: rgba(148, 163, 184, 0.15);
+    color: var(--text-light);
+    font-size: 10px;
+}
+.pricing-card-list li span {
+    min-width: 0;
+    flex: 1;
+}
+.pricing-card-featured:hover {
+    border-color: var(--primary-blue);
+}
+.pricing-card-btn {
+    padding: 16px 32px;
+    font-size: 17px;
+    font-weight: 600;
+    text-align: center;
+    display: block;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+.pricing-card-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+.pricing-card-btn-primary:hover {
+    box-shadow: 0 8px 24px rgba(30, 144, 255, 0.4);
+}
+.pricing-footer {
+    text-align: center;
+    margin-top: 64px;
+    padding-top: 48px;
+    border-top: 1px solid var(--border-color);
+}
+.pricing-footer-text {
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+.pricing-footer-btn {
+    padding: 16px 32px;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+.pricing-footer-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+/* —— Custom Solutions Card —— */
+.pricing-custom-card {
+    max-width: 900px;
+    margin: 0 auto 48px;
+    padding: 48px 56px;
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    border: 2px dashed rgba(30, 144, 255, 0.4);
+    border-radius: 20px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.pricing-custom-card:hover {
+    border-color: rgba(30, 144, 255, 0.6);
+    box-shadow: 0 8px 32px rgba(30, 144, 255, 0.08);
+}
+.pricing-custom-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+.pricing-custom-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 18px;
+    margin-bottom: 20px;
+    background: rgba(30, 144, 255, 0.12);
+    color: var(--primary-blue-dark);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border-radius: 999px;
+    border: 1px solid rgba(30, 144, 255, 0.25);
+}
+.pricing-custom-price {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+.pricing-custom-amount {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--primary-blue);
+    letter-spacing: -1px;
+}
+.pricing-custom-period {
+    font-size: 18px;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+.pricing-custom-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+}
+.pricing-custom-intro {
+    font-size: 17px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    max-width: 640px;
+    margin: 0 auto;
+}
+.pricing-custom-body {
+    padding-top: 28px;
+    border-top: 1px solid var(--border-color);
+}
+.pricing-custom-examples-label {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+}
+.pricing-custom-list {
+    list-style: none;
+    margin: 0 0 28px 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px 24px;
+}
+.pricing-custom-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+.pricing-custom-list li i.fa-check {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(34, 197, 94, 0.12);
+    color: #16a34a;
+    font-size: 10px;
+}
+.pricing-custom-cta-text {
+    font-size: 16px;
+    color: var(--text-primary);
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+.pricing-custom-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 28px;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+.pricing-custom-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(30, 144, 255, 0.4);
+}
+
+@media (max-width: 968px) {
+    .pricing-hero { padding: 64px 0 56px; }
+    .pricing-hero-title { font-size: 36px; }
+    .pricing-hero-subtitle, .pricing-hero-note { font-size: 16px; }
+    .pricing-main { padding: 56px 0 64px; }
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        max-width: 100%;
+    }
+    .pricing-custom-card { padding: 36px 32px; }
+    .pricing-custom-list { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+    .pricing-hero { padding: 48px 0 44px; }
+    .pricing-hero-pill { font-size: 11px; padding: 6px 12px; }
+    .pricing-hero-title { font-size: 28px; }
+    .pricing-card { padding: 32px 24px; }
+    .pricing-custom-card { padding: 28px 20px; }
+    .pricing-custom-amount { font-size: 40px; }
+    .pricing-custom-title { font-size: 24px; }
+    .pricing-custom-intro { font-size: 16px; }
+}
+</style>
+{% endblock %}

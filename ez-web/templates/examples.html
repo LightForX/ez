@@ -1,0 +1,351 @@
+{% extends "base.html" %}
+
+{% block title %}Example Websites - ez-web{% endblock %}
+
+{% block content %}
+<section class="examples-hero">
+    <div class="examples-hero-bg" aria-hidden="true"></div>
+    <div class="hero-wave-bottom" aria-hidden="true"></div>
+    <div class="container">
+        <div class="examples-hero-inner">
+            <span class="examples-hero-pill"><i class="fas fa-globe"></i> Examples</span>
+            <h1 class="examples-hero-title">Example Websites</h1>
+            <p class="examples-hero-subtitle">Browse example websites we've built. Each site is customized to fit the client's specific needs and goals — secure, fast, and built to convert.</p>
+            <div class="examples-trust-badges">
+                <div class="examples-badge">
+                    <i class="fas fa-lock"></i>
+                    <span>SSL Secure · HTTPS</span>
+                </div>
+                <div class="examples-badge">
+                    <i class="fab fa-google"></i>
+                    <span>Google Pixel</span>
+                </div>
+                <div class="examples-badge">
+                    <i class="fab fa-cloudflare"></i>
+                    <span>DDoS Protection · Cloudflare</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section examples-main">
+    <div class="examples-main-bg" aria-hidden="true"></div>
+    <div class="container">
+        <div class="examples-main-inner">
+            <section class="examples-recommendations">
+                <span class="examples-recommendations-pill"><i class="fas fa-trophy"></i> What Winning Sites Have</span>
+                <h2 class="examples-recommendations-title">Website minimum recommendations for businesses that want to win</h2>
+                <ul class="examples-recommendations-list">
+                    <li><i class="fas fa-search"></i> SEO responsive with fast load times</li>
+                    <li><i class="fas fa-star"></i> Google review funnel with past reviews linked on the page</li>
+                    <li><i class="fas fa-envelope"></i> Lead capture forms and SMS follow-ups after</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Detailed location & job notations on pages</li>
+                    <li><i class="fas fa-phone-alt"></i> Call button on top of page for easy business</li>
+                    <li><i class="fab fa-google"></i> Google Pixel & business page configured and ready to go</li>
+                </ul>
+                <div class="examples-recommendations-stats">
+                    <div class="examples-stats-quote">
+                        <p>Approximately <strong>75%</strong> of users judge a company's credibility and professionalism based on its website design, according to studies from Stanford University and other research.</p>
+                        <p><strong>84%</strong> of consumers believe a business with a website is more credible than one that only has a social media page.</p>
+                        <span class="examples-stats-source">Stanford University & industry research</span>
+                    </div>
+                </div>
+            </section>
+            <div class="examples-grid">
+                <article class="examples-card">
+                    <h3 class="examples-card-title">EDteam</h3>
+                    <p class="examples-card-desc">Online learning platform for coding and tech skills.</p>
+                    <a href="https://ed.team/" target="_blank" rel="noopener noreferrer" class="btn btn-primary examples-card-btn">View Website <i class="fas fa-external-link-alt"></i></a>
+                </article>
+                <article class="examples-card">
+                    <h3 class="examples-card-title">Accountant Consulting</h3>
+                    <p class="examples-card-desc">Accounting firm helping businesses expand internationally.</p>
+                    <a href="https://accountantconsulting.co.uk/" target="_blank" rel="noopener noreferrer" class="btn btn-primary examples-card-btn">View Website <i class="fas fa-external-link-alt"></i></a>
+                </article>
+                <article class="examples-card">
+                    <h3 class="examples-card-title">The Great Outdoor Gym</h3>
+                    <p class="examples-card-desc">Outdoor gym equipment manufacturer for parks and public spaces.</p>
+                    <a href="https://www.tgogc.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary examples-card-btn">View Website <i class="fas fa-external-link-alt"></i></a>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% set cta_title = 'Ready to Build Your Website?' %}
+{% set cta_subtitle = "We'll customize your site to match your brand and business goals." %}
+{% include "partials/cta_section.html" %}
+
+<style>
+/* —— Examples: cross blue hero + trust badges —— */
+.examples-hero {
+    position: relative;
+    padding: 88px 0 80px;
+    color: #fff;
+    overflow: hidden;
+}
+.examples-hero-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #1a7fe8 0%, var(--primary-blue) 45%, var(--primary-blue-dark) 100%);
+    z-index: 0;
+}
+.examples-hero-bg::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,0.06) 0%, transparent 50%),
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(255,255,255,0.15), transparent),
+        url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z' fill='%23ffffff' fill-opacity='0.03'/%3E%3C/g%3E%3C/svg%3E");
+    z-index: 1;
+}
+.examples-hero .container { position: relative; z-index: 2; }
+.examples-hero-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+}
+.examples-hero-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+.examples-hero-title {
+    font-size: clamp(36px, 5vw, 52px);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 24px rgba(0,0,0,0.15);
+}
+.examples-hero-subtitle {
+    font-size: 18px;
+    line-height: 1.65;
+    opacity: 0.95;
+    max-width: 560px;
+    margin: 0 auto;
+}
+.examples-trust-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px 32px;
+    margin-top: 40px;
+}
+.examples-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    opacity: 0.95;
+}
+.examples-badge i {
+    font-size: 18px;
+    color: #fff;
+}
+
+.examples-main {
+    position: relative;
+    padding: 72px 0 80px;
+}
+.examples-main-bg {
+    position: absolute;
+    inset: 0;
+    background: #ffffff;
+    z-index: 0;
+}
+.examples-main .container { position: relative; z-index: 1; }
+.examples-main-inner { max-width: 1200px; margin: 0 auto; }
+
+/* —— Example site cards: 3-column symmetric grid —— */
+.examples-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+.examples-card {
+    background: var(--bg-white);
+    padding: 40px 32px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+    border: 1px solid var(--border-color);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.examples-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+}
+.examples-card-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+}
+.examples-card-desc {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+    flex-grow: 1;
+}
+.examples-card-btn {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.examples-card-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(30, 144, 255, 0.35);
+}
+.examples-card-btn i {
+    margin-left: 8px;
+    font-size: 12px;
+}
+
+/* —— Recommendations block —— */
+.examples-recommendations {
+    margin-bottom: 56px;
+    padding: 48px 56px;
+    background: linear-gradient(145deg, #ffffff 0%, #f8fafc 50%, #f1f5f9 100%);
+    border-radius: 24px;
+    border: 1px solid rgba(30, 144, 255, 0.12);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06), 0 0 0 1px rgba(255,255,255,0.5) inset;
+}
+.examples-recommendations-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 18px;
+    margin-bottom: 16px;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-dark) 100%);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border-radius: 999px;
+    box-shadow: 0 4px 12px rgba(30, 144, 255, 0.35);
+}
+.examples-recommendations-pill i {
+    font-size: 13px;
+}
+.examples-recommendations-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 28px;
+    text-align: center;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+}
+.examples-recommendations-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 36px 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px 28px;
+}
+.examples-recommendations-list li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    font-size: 16px;
+    color: var(--text-secondary);
+    background: rgba(255,255,255,0.7);
+    border-radius: 12px;
+    border: 1px solid rgba(30, 144, 255, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.examples-recommendations-list li:hover {
+    transform: translateX(4px);
+    box-shadow: 0 4px 12px rgba(30, 144, 255, 0.12);
+}
+.examples-recommendations-list li i {
+    color: var(--primary-blue);
+    flex-shrink: 0;
+    font-size: 17px;
+    width: 24px;
+    text-align: center;
+}
+.examples-recommendations-stats {
+    padding: 0;
+}
+.examples-stats-quote {
+    padding: 28px 32px;
+    background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+    border-radius: 16px;
+    border: 1px solid rgba(30, 144, 255, 0.15);
+    border-left: 4px solid var(--primary-blue);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+.examples-stats-quote p {
+    margin: 0 0 16px 0;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--text-secondary);
+}
+.examples-stats-quote p:last-of-type {
+    margin-bottom: 0;
+}
+.examples-stats-quote strong {
+    color: var(--primary-blue);
+    font-weight: 700;
+}
+.examples-stats-source {
+    display: block;
+    margin-top: 16px;
+    font-size: 12px;
+    color: var(--text-secondary);
+    opacity: 0.8;
+    font-style: italic;
+}
+
+@media (max-width: 968px) {
+    .examples-hero { padding: 64px 0 56px; }
+    .examples-hero-title { font-size: 36px; }
+    .examples-hero-subtitle { font-size: 16px; }
+    .examples-trust-badges { margin-top: 32px; gap: 16px; }
+    .examples-grid { grid-template-columns: 1fr; gap: 24px; }
+}
+
+@media (max-width: 640px) {
+    .examples-hero { padding: 48px 0 44px; }
+    .examples-hero-pill { font-size: 11px; padding: 6px 12px; }
+    .examples-hero-title { font-size: 28px; }
+    .examples-badge { font-size: 12px; padding: 10px 16px; }
+    .examples-card { padding: 32px 24px; }
+    .examples-recommendations { margin-bottom: 40px; padding: 28px 20px; }
+    .examples-recommendations-title { font-size: 20px; margin-bottom: 20px; }
+    .examples-recommendations-list { grid-template-columns: 1fr; gap: 12px; margin-bottom: 28px; }
+    .examples-recommendations-list li { padding: 12px 14px; font-size: 15px; }
+    .examples-stats-quote { padding: 20px 20px; }
+    .examples-stats-quote p { font-size: 15px; }
+}
+</style>
+{% endblock %}

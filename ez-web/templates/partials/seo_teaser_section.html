@@ -1,0 +1,31 @@
+{# Reusable SEO teaser section used on Home + Services #}
+<section class="{{ seo_section_class|default('section') }}">
+    <div class="container">
+        <h2 class="section-title">{{ seo_title|default('Built for search engines') }}</h2>
+        <p class="section-subtitle">{{ seo_subtitle|default('SEO-optimized to help customers find you') }}</p>
+
+        <div class="seo-grid">
+            <div class="feature-card fade-in-up">
+                <div class="feature-icon"><i class="fas fa-search"></i></div>
+                <h3>On-Page SEO</h3>
+                <p>Proper H1/H2 structure, meta tags, and keyword targeting for your location and services.</p>
+            </div>
+            <div class="feature-card fade-in-up delay-1">
+                <div class="feature-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <h3>Location Targeting</h3>
+                <p>Location-specific pages and service keyword optimization to rank in local search results.</p>
+            </div>
+            <div class="feature-card fade-in-up delay-2">
+                <div class="feature-icon"><i class="fas fa-tachometer-alt"></i></div>
+                <h3>Fast Load Times</h3>
+                <p>Optimized for speed with fast page loads that search engines and users love.</p>
+            </div>
+            <div class="feature-card fade-in-up delay-3">
+                <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+                <h3>Fully Indexable</h3>
+                <p>All pages properly structured and indexable by search engines for maximum visibility.</p>
+            </div>
+        </div>
+    </div>
+</section>
+

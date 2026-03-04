@@ -1,0 +1,37 @@
+{# Reusable lead form used on Contact + Book Call (Form tab) #}
+<form class="contact-form"
+      id="{{ lead_form_id|default('leadForm') }}"
+      data-lead-form="1"
+      data-lead-source="{{ lead_source|default('contact') }}">
+    <div class="success-message" data-success-message style="display: none;">
+        <i class="fas fa-check-circle"></i> Thank you! We've received your message. We'll be reaching out shortly!
+    </div>
+
+    <div class="form-group">
+        <label for="{{ lead_form_id|default('leadForm') }}_name">Name *</label>
+        <input type="text" id="{{ lead_form_id|default('leadForm') }}_name" name="name" required placeholder="Your name">
+    </div>
+
+    <div class="form-group">
+        <label for="{{ lead_form_id|default('leadForm') }}_email">Email *</label>
+        <input type="email" id="{{ lead_form_id|default('leadForm') }}_email" name="email" required placeholder="your@email.com">
+    </div>
+
+    <div class="form-group">
+        <label for="{{ lead_form_id|default('leadForm') }}_phone">Phone</label>
+        <input type="tel" id="{{ lead_form_id|default('leadForm') }}_phone" name="phone" placeholder="(555) 123-4567">
+    </div>
+
+    <div class="form-group">
+        <label for="{{ lead_form_id|default('leadForm') }}_business">Business Name (optional)</label>
+        <input type="text" id="{{ lead_form_id|default('leadForm') }}_business" name="business" placeholder="Your business name">
+    </div>
+
+    <div class="form-group">
+        <label for="{{ lead_form_id|default('leadForm') }}_message">Message *</label>
+        <textarea id="{{ lead_form_id|default('leadForm') }}_message" name="message" required placeholder="{{ lead_message_placeholder|default("Tell us about your project...") }}"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary btn-block">{{ lead_submit_label|default('Send Message') }}</button>
+</form>
+

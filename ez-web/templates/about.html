@@ -1,0 +1,180 @@
+{% extends "base.html" %}
+
+{% block title %}Resources - ez-web{% endblock %}
+{% block meta_description %}Resources and support from ez-web. Learn about our approach to websites, lead capture, and service for busy teams.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="section-hero" style="background: linear-gradient(135deg, #1a7fe8 0%, var(--primary-blue) 45%, var(--primary-blue-dark) 100%); color: white; padding: 80px 0; position: relative; overflow: hidden;">
+    <div class="hero-wave-bottom" aria-hidden="true"></div>
+    <div class="container">
+        <div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+            <h1 class="page-hero-title" style="color: white; font-size: 56px; margin-bottom: 24px; text-shadow: 0 2px 20px rgba(0,0,0,0.2);">Resources & Support</h1>
+            <p class="page-hero-subtitle" style="color: rgba(255,255,255,0.95); font-size: 22px; line-height: 1.6; max-width: 700px; margin: 0 auto;">Guidance, onboarding, and integrations — without the fluff.</p>
+            <p style="margin-top: 20px; font-size: 15px; color: rgba(255,255,255,0.85);">I'm the owner — pursuing a degree in computer engineering and a minor in mathematics.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Resource Categories -->
+<section class="section">
+    <div class="container">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; margin-bottom: 48px;">
+                <div style="background: var(--bg-white); padding: 48px; border-radius: 24px; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); border: 1px solid var(--border-color); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 40px rgba(0, 0, 0, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 32px rgba(0, 0, 0, 0.1)'">
+                    <div style="width: 72px; height: 72px; margin-bottom: 28px; background: linear-gradient(135deg, rgba(30, 144, 255, 0.15) 0%, rgba(30, 144, 255, 0.25) 100%); border-radius: 18px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-book" style="font-size: 32px; color: var(--primary-blue);"></i>
+                    </div>
+                    <h3 style="font-size: 28px; font-weight: 700; color: var(--text-primary); margin-bottom: 16px;">Getting Started</h3>
+                    <p style="color: var(--text-secondary); font-size: 17px; line-height: 1.8; margin-bottom: 24px;">What to expect during onboarding, what we need from you, and how we launch.</p>
+                    <a href="/book-call" style="color: var(--primary-blue); font-weight: 600; text-decoration: none; font-size: 16px; transition: color 0.2s;" onmouseover="this.style.color='#0066CC'" onmouseout="this.style.color='var(--primary-blue)'">Book onboarding <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div style="background: var(--bg-white); padding: 48px; border-radius: 24px; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); border: 1px solid var(--border-color); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 40px rgba(0, 0, 0, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 32px rgba(0, 0, 0, 0.1)'">
+                    <div style="width: 72px; height: 72px; margin-bottom: 28px; background: linear-gradient(135deg, rgba(30, 144, 255, 0.15) 0%, rgba(30, 144, 255, 0.25) 100%); border-radius: 18px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-code" style="font-size: 32px; color: var(--primary-blue);"></i>
+                    </div>
+                    <h3 style="font-size: 28px; font-weight: 700; color: var(--text-primary); margin-bottom: 16px;">Integrations (By Request)</h3>
+                    <p style="color: var(--text-secondary); font-size: 17px; line-height: 1.8; margin-bottom: 24px;">Need CRM routing or spreadsheet updates? We'll align during onboarding.</p>
+                    <a href="/book-call" style="color: var(--primary-blue); font-weight: 600; text-decoration: none; font-size: 16px; transition: color 0.2s;" onmouseover="this.style.color='#0066CC'" onmouseout="this.style.color='var(--primary-blue)'">Ask about integrations <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div style="background: var(--bg-white); padding: 48px; border-radius: 24px; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); border: 1px solid var(--border-color); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 40px rgba(0, 0, 0, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 32px rgba(0, 0, 0, 0.1)'">
+                    <div style="width: 72px; height: 72px; margin-bottom: 28px; background: linear-gradient(135deg, rgba(30, 144, 255, 0.15) 0%, rgba(30, 144, 255, 0.25) 100%); border-radius: 18px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-shield-alt" style="font-size: 32px; color: var(--primary-blue);"></i>
+                    </div>
+                    <h3 style="font-size: 28px; font-weight: 700; color: var(--text-primary); margin-bottom: 16px;">Privacy & Data Handling</h3>
+                    <p style="color: var(--text-secondary); font-size: 17px; line-height: 1.8; margin-bottom: 24px;">We keep onboarding simple and only collect the info needed to deliver your setup.</p>
+                    <a href="/book-call" style="color: var(--primary-blue); font-weight: 600; text-decoration: none; font-size: 16px; transition: color 0.2s;" onmouseover="this.style.color='#0066CC'" onmouseout="this.style.color='var(--primary-blue)'">Book a call <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div style="background: var(--bg-white); padding: 48px; border-radius: 24px; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); border: 1px solid var(--border-color); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 40px rgba(0, 0, 0, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 32px rgba(0, 0, 0, 0.1)'">
+                    <div style="width: 72px; height: 72px; margin-bottom: 28px; background: linear-gradient(135deg, rgba(30, 144, 255, 0.15) 0%, rgba(30, 144, 255, 0.25) 100%); border-radius: 18px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-graduation-cap" style="font-size: 32px; color: var(--primary-blue);"></i>
+                    </div>
+                    <h3 style="font-size: 28px; font-weight: 700; color: var(--text-primary); margin-bottom: 16px;">Launch Checklist</h3>
+                    <p style="color: var(--text-secondary); font-size: 17px; line-height: 1.8; margin-bottom: 24px;">A clear checklist to go live: copy, branding, forms, and review links.</p>
+                    <a href="/book-call" style="color: var(--primary-blue); font-weight: 600; text-decoration: none; font-size: 16px; transition: color 0.2s;" onmouseover="this.style.color='#0066CC'" onmouseout="this.style.color='var(--primary-blue)'">Start checklist <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div style="background: var(--bg-white); padding: 48px; border-radius: 24px; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); border: 1px solid var(--border-color); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 40px rgba(0, 0, 0, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 32px rgba(0, 0, 0, 0.1)'">
+                    <div style="width: 72px; height: 72px; margin-bottom: 28px; background: linear-gradient(135deg, rgba(30, 144, 255, 0.15) 0%, rgba(30, 144, 255, 0.25) 100%); border-radius: 18px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-users" style="font-size: 32px; color: var(--primary-blue);"></i>
+                    </div>
+                    <h3 style="font-size: 28px; font-weight: 700; color: var(--text-primary); margin-bottom: 16px;">Support</h3>
+                    <p style="color: var(--text-secondary); font-size: 17px; line-height: 1.8; margin-bottom: 24px;">Questions about pricing, onboarding, or integrations? Send a message and we'll follow up.</p>
+                    <a href="/book-call" style="color: var(--primary-blue); font-weight: 600; text-decoration: none; font-size: 16px; transition: color 0.2s;" onmouseover="this.style.color='#0066CC'" onmouseout="this.style.color='var(--primary-blue)'">Book a call <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Support Options -->
+<section class="section">
+    <div class="container">
+        <div style="max-width: 1000px; margin: 0 auto;">
+            <div style="text-align: center; margin-bottom: 48px;">
+                <h2 style="font-size: 42px; font-weight: 700; color: var(--text-primary); margin-bottom: 16px; letter-spacing: -0.8px;">Get Support</h2>
+                <p style="font-size: 20px; color: var(--text-secondary); line-height: 1.7; max-width: 700px; margin: 0 auto;">Book a call or message us — we'll align on what you need.</p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px;">
+                <div style="background: var(--bg-white); padding: 48px; border-radius: 24px; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); border: 1px solid var(--border-color); text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 40px rgba(0, 0, 0, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 32px rgba(0, 0, 0, 0.1)'">
+                    <div style="width: 72px; height: 72px; margin: 0 auto 28px; background: linear-gradient(135deg, rgba(30, 144, 255, 0.15) 0%, rgba(30, 144, 255, 0.25) 100%); border-radius: 18px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-headset" style="font-size: 32px; color: var(--primary-blue);"></i>
+                    </div>
+                    <h3 style="font-size: 28px; font-weight: 700; color: var(--text-primary); margin-bottom: 16px;">Message Us</h3>
+                    <p style="color: var(--text-secondary); font-size: 17px; line-height: 1.8; margin-bottom: 32px;">Send details and we'll respond with next steps.</p>
+                    <a href="/book-call" class="btn btn-secondary" style="padding: 16px 32px; font-size: 17px; font-weight: 600; text-decoration: none; border-radius: 12px; transition: all 0.3s ease; display: inline-block;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 24px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">Book a call</a>
+                </div>
+                
+                <div style="background: var(--bg-white); padding: 48px; border-radius: 24px; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); border: 1px solid var(--border-color); text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 40px rgba(0, 0, 0, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 32px rgba(0, 0, 0, 0.1)'">
+                    <div style="width: 72px; height: 72px; margin: 0 auto 28px; background: linear-gradient(135deg, rgba(30, 144, 255, 0.15) 0%, rgba(30, 144, 255, 0.25) 100%); border-radius: 18px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-calendar-check" style="font-size: 32px; color: var(--primary-blue);"></i>
+                    </div>
+                    <h3 style="font-size: 28px; font-weight: 700; color: var(--text-primary); margin-bottom: 16px;">Schedule a Call</h3>
+                    <p style="color: var(--text-secondary); font-size: 17px; line-height: 1.8; margin-bottom: 32px;">Walk through onboarding, pricing, and your setup requirements.</p>
+                    <a href="/book-call" class="btn btn-primary" style="padding: 16px 32px; font-size: 17px; font-weight: 600; text-decoration: none; border-radius: 12px; transition: all 0.3s ease; display: inline-block; box-shadow: 0 4px 12px rgba(30, 144, 255, 0.3);" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 24px rgba(30, 144, 255, 0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 12px rgba(30, 144, 255, 0.3)'">Book a Call</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Company — + pattern blue (matches dashboard bottom) -->
+<section class="section section-alt cta-pattern-bg" style="background: linear-gradient(135deg, #1a7fe8 0%, var(--primary-blue) 45%, var(--primary-blue-dark) 100%); color: white; padding: 80px 0;">
+    <div class="container">
+        <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <h2 style="font-size: 48px; font-weight: 700; color: white; margin-bottom: 20px; letter-spacing: -1px; text-shadow: 0 2px 20px rgba(0,0,0,0.2);">About ez-web</h2>
+            <p style="font-size: 20px; color: rgba(255,255,255,0.95); line-height: 1.7; margin: 0;">
+                ez-web builds clean, conversion-focused websites for service businesses — with lead capture, automated SMS,
+                lead management, and simple integrations when you need them. You stay focused on the work; we handle the site
+                setup and the follow-up system behind it.
+            </p>
+        </div>
+    </div>
+</section>
+
+{% include "partials/cta_section.html" %}
+
+<style>
+.cta-pattern-bg {
+    position: relative;
+    overflow: hidden;
+}
+.cta-pattern-bg::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,0.06) 0%, transparent 50%),
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(255,255,255,0.15), transparent),
+        url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z' fill='%23ffffff' fill-opacity='0.03'/%3E%3C/g%3E%3C/svg%3E");
+    z-index: 0;
+}
+.cta-pattern-bg .container { position: relative; z-index: 1; }
+
+@media (max-width: 968px) {
+    .section-hero h1 {
+        font-size: 40px !important;
+    }
+
+    .section-hero p {
+        font-size: 18px !important;
+    }
+
+    .section > .container > div[style*="max-width: 1200px"] > div[style*="grid-template-columns: repeat(2, 1fr)"] {
+        grid-template-columns: 1fr !important;
+        gap: 24px !important;
+    }
+
+    .section > .container > div[style*="max-width: 1000px"] > div[style*="grid-template-columns: repeat(2, 1fr)"] {
+        grid-template-columns: 1fr !important;
+        gap: 24px !important;
+    }
+
+    .section > .container > div[style*="max-width: 1000px"] h2 {
+        font-size: 32px !important;
+    }
+
+    .section-alt h2 {
+        font-size: 36px !important;
+    }
+}
+
+@media (max-width: 640px) {
+    .section > .container > div[style*="max-width: 1200px"] > div[style*="grid-template-columns: repeat(2, 1fr)"] > div {
+        padding: 32px 24px !important;
+    }
+
+    .section > .container > div[style*="max-width: 1000px"] > div[style*="grid-template-columns: repeat(2, 1fr)"] > div {
+        padding: 32px 24px !important;
+    }
+
+    .section-alt h2 {
+        font-size: 28px !important;
+    }
+}
+</style>
+{% endblock %}

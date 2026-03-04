@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+
+{% block title %}Google Review - ez-web{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container">
+    <h1 class="section-title">Leave a review</h1>
+    <p class="section-subtitle">Click a star rating. 5 stars takes you to Google to leave a review. 1–4 stars won't redirect — you can share private feedback instead.</p>
+
+    <div class="final-cta-box" style="max-width: 760px; margin: 0 auto;">
+      <div class="review-stars" aria-label="Rating">
+        <button type="button" class="star" data-value="1" aria-label="1 star"><i class="fas fa-star"></i></button>
+        <button type="button" class="star" data-value="2" aria-label="2 stars"><i class="fas fa-star"></i></button>
+        <button type="button" class="star" data-value="3" aria-label="3 stars"><i class="fas fa-star"></i></button>
+        <button type="button" class="star" data-value="4" aria-label="4 stars"><i class="fas fa-star"></i></button>
+        <button type="button" class="star" data-value="5" aria-label="5 stars"><i class="fas fa-star"></i></button>
+      </div>
+
+      <div id="reviewActions" style="margin-top: 18px; display: none;">
+        <div id="googleBlock" style="display: none;">
+          <p style="color: var(--text-secondary); margin-bottom: 16px;">Thanks! Taking you to Google to leave a public review.</p>
+          <a id="googleLink" href="{{ google_url }}" class="btn btn-primary">Continue to Google</a>
+        </div>
+
+        <div id="feedbackBlock" style="display: none;">
+          <p style="color: var(--text-secondary); margin-bottom: 16px;">Thanks — please share what we could do better. This stays private.</p>
+
+          <form class="contact-form" id="feedbackForm" onsubmit="submitFeedback(event)">
+            <input type="hidden" id="ratingValue" name="rating" value="">
+
+            <div class="form-group">
+              <label for="fbName">Name (optional)</label>
+              <input type="text" id="fbName" name="name" placeholder="Your name">
+            </div>
+
+            <div class="form-group">
+              <label for="fbEmail">Email (optional)</label>
+              <input type="email" id="fbEmail" name="email" placeholder="you@email.com">
+            </div>
+
+            <div class="form-group">
+              <label for="fbMessage">Feedback *</label>
+              <textarea id="fbMessage" name="message" required placeholder="Tell us what happened..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-secondary btn-block">Send Private Feedback</button>
+          </form>
+        </div>
+      </div>
+
+      <p style="margin-top: 18px; color: var(--text-light); font-size: 13px;">
+        Set GOOGLE_REVIEW_URL in .env for your business's Google review link.
+      </p>
+    </div>
+  </div>
+</section>
+
+<script>
+let selectedRating = 0;
+
+function updateStars(value) {
+  document.querySelectorAll('.review-stars .star').forEach((btn) => {
+    const v = parseInt(btn.getAttribute('data-value'), 10);
+    btn.classList.toggle('active', v <= value);
+  });
+}
+
+function setRating(value) {
+  selectedRating = value;
+  updateStars(value);
+  document.getElementById('reviewActions').style.display = 'block';
+  document.getElementById('ratingValue').value = String(value);
+
+  const googleBlock = document.getElementById('googleBlock');
+  const feedbackBlock = document.getElementById('feedbackBlock');
+
+  if (value === 5) {
+    feedbackBlock.style.display = 'none';
+    googleBlock.style.display = 'block';
+    window.location.href = document.getElementById('googleLink').href;
+  } else {
+    googleBlock.style.display = 'none';
+    feedbackBlock.style.display = 'block';
+  }
+}
+
+document.querySelectorAll('.review-stars .star').forEach((btn) => {
+  btn.addEventListener('click', () => setRating(parseInt(btn.getAttribute('data-value'), 10)));
+});
+
+function submitFeedback(event) {
+  event.preventDefault();
+
+  const payload = {
+    name: document.getElementById('fbName').value || 'Anonymous',
+    email: document.getElementById('fbEmail').value || 'n/a',
+    message: `[Private Review Feedback] Rating: ${selectedRating} - ${document.getElementById('fbMessage').value}`
+  };
+
+  fetch('/api/contact', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload)
+  }).then(() => {
+    document.getElementById('fbMessage').value = '';
+    alert('Thanks — your feedback was sent.');
+  }).catch(() => {
+    alert('Unable to send right now. Please try again.');
+  });
+}
+</script>
+{% endblock %}
+

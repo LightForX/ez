@@ -1,0 +1,370 @@
+{% extends "base.html" %}
+
+{% block title %}SEO Checklist & Implementation - ez-web{% endblock %}
+{% block meta_description %}Complete SEO foundation for every website: sitemap.xml, robots.txt, on-page optimization, local signals, speed, and site structure. Technical SEO implemented from day one.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="seo-hero">
+    <div class="seo-hero-bg" aria-hidden="true"></div>
+    <div class="hero-wave-bottom" aria-hidden="true"></div>
+    <div class="container">
+        <div class="seo-hero-inner">
+            <span class="seo-hero-pill"><i class="fab fa-chrome"></i> Google-optimized</span>
+            <h1 class="seo-hero-title">SEO-Ready Website Setup</h1>
+            <p class="seo-hero-subtitle">Built the way Google expects. Sitemaps, Search Console, and indexing — all set up so Google finds, understands, and ranks your pages. Every site we create is ready for Chrome and Google.</p>
+            <div class="seo-hero-google-badge">
+                <i class="fab fa-chrome"></i>
+                <span>Works with Google Search, Search Console &amp; Chrome</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Main SEO Features -->
+<section class="seo-main">
+    <div class="seo-main-bg" aria-hidden="true"></div>
+    <div class="container">
+        <div class="seo-main-inner">
+            <p class="seo-intro">Every website includes technical SEO, on-page optimization, local signals, and performance optimization — all implemented from day one.</p>
+            <div class="seo-google-partner">
+                <div class="seo-google-partner-icon"><i class="fab fa-chrome"></i></div>
+                <div class="seo-google-partner-text">
+                    <strong>Built for Google.</strong> We follow Google's best practices — sitemaps, meta tags, and structure that Google's crawlers love. Search Console verification included so you can track how Google sees your site.
+                </div>
+            </div>
+            <h2 class="seo-section-title">Complete SEO Foundation</h2>
+
+            <div class="seo-foundation-grid">
+                <div class="seo-foundation-card">
+                    <span class="seo-foundation-num" aria-hidden="true">01</span>
+                    <div class="seo-foundation-accent"></div>
+                    <div class="seo-foundation-icon"><i class="fas fa-sitemap"></i></div>
+                    <h3 class="seo-foundation-title">Technical Foundation</h3>
+                    <p class="seo-foundation-desc">Sitemaps, robots rules, and structure built the way Google expects. Search Console verification included so you see exactly how Google indexes your site.</p>
+                    <ul class="service-features" style="margin: 0; padding: 0; text-align: left;">
+                        <li>Sitemap.xml for all public pages</li>
+                        <li>Robots.txt configuration</li>
+                        <li>Search Console verification</li>
+                        <li>Post-launch indexing check</li>
+                    </ul>
+                </div>
+                <div class="seo-foundation-card">
+                    <span class="seo-foundation-num" aria-hidden="true">02</span>
+                    <div class="seo-foundation-accent"></div>
+                    <div class="seo-foundation-icon"><i class="fas fa-file-signature"></i></div>
+                    <h3 class="seo-foundation-title">On-Page SEO</h3>
+                    <p class="seo-foundation-desc">Consistent titles, meta descriptions, heading structure, and keyword placement across every page.</p>
+                    <ul class="service-features" style="margin: 0; padding: 0; text-align: left;">
+                        <li>One H1 per page</li>
+                        <li>Unique title + meta description</li>
+                        <li>Proper H2/H3 hierarchy</li>
+                        <li>Natural keyword placement</li>
+                    </ul>
+                </div>
+                <div class="seo-foundation-card">
+                    <span class="seo-foundation-num" aria-hidden="true">03</span>
+                    <div class="seo-foundation-accent"></div>
+                    <div class="seo-foundation-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3 class="seo-foundation-title">Local SEO Signals</h3>
+                    <p class="seo-foundation-desc">NAP consistency, service + city targeting, and clear location-based page structure.</p>
+                    <ul class="service-features" style="margin: 0; padding: 0; text-align: left;">
+                        <li>NAP consistency (footer + contact)</li>
+                        <li>Service + city on homepage</li>
+                        <li>Google Map on page</li>
+                        <li>Location pages when relevant</li>
+                        <li>LocalBusiness schema markup</li>
+                    </ul>
+                </div>
+                <div class="seo-foundation-bottom-row">
+                    <div class="seo-foundation-card">
+                        <span class="seo-foundation-num" aria-hidden="true">04</span>
+                        <div class="seo-foundation-accent"></div>
+                        <div class="seo-foundation-icon"><i class="fas fa-bolt"></i></div>
+                        <h3 class="seo-foundation-title">Speed & Performance</h3>
+                        <p class="seo-foundation-desc">Mobile-first design, fast load times, and conversion-friendly layouts that support SEO.</p>
+                        <ul class="service-features" style="margin: 0; padding: 0; text-align: left;">
+                            <li>Mobile-first responsive design</li>
+                            <li>Image compression + WebP format</li>
+                            <li>Lazy-loaded images</li>
+                            <li>Optimized CSS/JS</li>
+                        </ul>
+                    </div>
+                    <div class="seo-foundation-card">
+                        <span class="seo-foundation-num" aria-hidden="true">05</span>
+                        <div class="seo-foundation-accent"></div>
+                        <div class="seo-foundation-icon"><i class="fas fa-layer-group"></i></div>
+                        <h3 class="seo-foundation-title">Site Structure</h3>
+                        <p class="seo-foundation-desc">Clear navigation, service pages, location pages, and internal linking that builds authority.</p>
+                        <ul class="service-features" style="margin: 0; padding: 0; text-align: left;">
+                            <li>One page per service</li>
+                            <li>One page per location</li>
+                            <li>Clean, readable URLs</li>
+                            <li>Strategic internal linking</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+{% set cta_title = 'Ready to get started?' %}
+{% set cta_subtitle = 'Book a call to discuss your website needs and how we can help.' %}
+{% include "partials/cta_section.html" %}
+
+<style>
+/* —— SEO page: solutions-style hero, main, cards —— */
+.seo-hero {
+    position: relative;
+    padding: 88px 0 80px;
+    color: #fff;
+    overflow: hidden;
+}
+.seo-hero-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #1a7fe8 0%, var(--primary-blue) 45%, var(--primary-blue-dark) 100%);
+    z-index: 0;
+}
+.seo-hero-bg::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,0.06) 0%, transparent 50%),
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(255,255,255,0.15), transparent),
+        url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z' fill='%23ffffff' fill-opacity='0.03'/%3E%3C/g%3E%3C/svg%3E");
+    z-index: 1;
+}
+.seo-hero .container { position: relative; z-index: 2; }
+.seo-hero-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+}
+.seo-hero-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+.seo-hero-title {
+    font-size: clamp(36px, 5vw, 52px);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 24px rgba(0,0,0,0.15);
+}
+.seo-hero-subtitle {
+    font-size: 18px;
+    line-height: 1.65;
+    opacity: 0.95;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.seo-hero-google-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 28px;
+    padding: 12px 20px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    opacity: 0.95;
+}
+.seo-hero-google-badge i {
+    font-size: 22px;
+    color: #fff;
+}
+
+.seo-google-partner {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 720px;
+    margin: 0 auto 48px;
+    padding: 24px 28px;
+    background: linear-gradient(135deg, rgba(66, 133, 244, 0.06) 0%, rgba(52, 168, 83, 0.06) 100%);
+    border: 1px solid rgba(66, 133, 244, 0.2);
+    border-radius: 16px;
+}
+.seo-google-partner-icon {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(66, 133, 244, 0.12) 0%, rgba(66, 133, 244, 0.06) 100%);
+    border: 1px solid rgba(66, 133, 244, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.seo-google-partner-icon i {
+    font-size: 28px;
+    color: #4285f4;
+}
+.seo-google-partner-text {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+}
+.seo-google-partner-text strong {
+    color: var(--text-primary);
+}
+
+.seo-main {
+    position: relative;
+    padding: 72px 0 80px;
+}
+.seo-main-bg {
+    position: absolute;
+    inset: 0;
+    background: #ffffff;
+    z-index: 0;
+}
+.seo-main .container { position: relative; z-index: 1; }
+.seo-main-inner { max-width: 1200px; margin: 0 auto; }
+.seo-intro {
+    max-width: 640px;
+    margin: 0 auto 48px;
+    text-align: center;
+    font-size: 17px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+.seo-section-title {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+    margin-bottom: 56px;
+}
+
+/* 3 on top, 2 on bottom — even layout */
+.seo-foundation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-bottom: 80px;
+}
+.seo-foundation-card {
+    position: relative;
+    background: var(--bg-white);
+    padding: 36px 32px 40px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06), 0 0 0 1px rgba(30, 144, 255, 0.02);
+    transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.28s ease, border-color 0.2s ease;
+    overflow: hidden;
+}
+.seo-foundation-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(30, 144, 255, 0.08);
+    border-color: rgba(30, 144, 255, 0.15);
+}
+.seo-foundation-num {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: rgba(30, 144, 255, 0.2);
+    font-variant-numeric: tabular-nums;
+}
+.seo-foundation-accent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-blue), var(--primary-blue-light));
+    opacity: 0.9;
+}
+.seo-foundation-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(30, 144, 255, 0.12) 0%, rgba(30, 144, 255, 0.06) 100%);
+    border: 1px solid rgba(30, 144, 255, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 22px;
+}
+.seo-foundation-icon i {
+    font-size: 24px;
+    color: var(--primary-blue);
+}
+.seo-foundation-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+}
+.seo-foundation-desc {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.72;
+    margin: 0 0 20px 0;
+}
+.seo-foundation-bottom-row {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+.seo-foundation-bottom-row .seo-foundation-card {
+    flex: 1 1 320px;
+    max-width: calc((1200px - 28px) / 2);
+}
+
+@media (max-width: 968px) {
+    .seo-hero { padding: 64px 0 56px; }
+    .seo-hero-title { font-size: 36px; }
+    .seo-hero-subtitle { font-size: 16px; }
+    .seo-hero-google-badge { font-size: 13px; padding: 10px 16px; margin-top: 24px; }
+    .seo-google-partner { flex-direction: column; align-items: center; text-align: center; padding: 20px; }
+    .seo-main { padding: 56px 0 64px; }
+    .seo-section-title { font-size: 32px; margin-bottom: 40px; }
+    .seo-foundation-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+    .seo-foundation-bottom-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .seo-foundation-bottom-row .seo-foundation-card { max-width: none; }
+}
+
+@media (max-width: 640px) {
+    .seo-hero { padding: 48px 0 44px; }
+    .seo-hero-pill { font-size: 11px; padding: 6px 12px; }
+    .seo-hero-title { font-size: 28px; }
+    .seo-hero-google-badge { font-size: 12px; padding: 8px 14px; flex-wrap: wrap; justify-content: center; }
+    .seo-foundation-card { padding: 28px 24px 32px; }
+    .seo-foundation-num { top: 16px; right: 16px; font-size: 11px; }
+    .seo-foundation-title { font-size: 20px; }
+    .seo-foundation-desc { font-size: 14px; }
+    .seo-section-title { font-size: 28px; }
+}
+</style>
+{% endblock %}

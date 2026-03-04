@@ -1,0 +1,157 @@
+{% extends "base.html" %}
+
+{% block meta_description %}ez-web makes website setup simple. Professional websites, lead capture, and CRM integration for service businesses — built for busy teams. Book a call to get started.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-wave-bottom" aria-hidden="true"></div>
+    <div class="hero-content">
+        <h1 class="fade-in-up">
+            <span class="hero-ez">ez</span>-web makes website setup<br>
+            <span class="highlight">simple</span>
+        </h1>
+        <p class="fade-in-up delay-1">Professional websites and lead capture that keep your pipeline moving — built for busy teams.</p>
+        <div class="hero-buttons fade-in-up delay-2">
+            <a href="/book-call" class="btn btn-primary btn-hero">
+                <span>Book a Call</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+        <div class="hero-lead-magnet fade-in-up delay-2">
+            <p class="lead-magnet-label">Free resource</p>
+            <h2 class="lead-magnet-title">The complete playbook for websites that convert</h2>
+            <p class="lead-magnet-desc">20+ pages on SEO, Google Ads, lead capture &amp; conversion — what to do and what to avoid. No sign-up, instant download.</p>
+            <ul class="lead-magnet-bullets" aria-hidden="true">
+                <li><i class="fas fa-check"></i> SEO that actually gets you found</li>
+                <li><i class="fas fa-check"></i> Landing pages that work with Google Ads</li>
+                <li><i class="fas fa-check"></i> Lead forms that convert</li>
+            </ul>
+            <a href="{{ url_for('download_website_guide') }}" class="btn btn-primary btn-hero lead-magnet-cta" download="ez-web-website-guide.pdf">
+                <i class="fas fa-download"></i>
+                <span>Get the free guide</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Industry Strip -->
+<section class="trusted-section trusted-section--text">
+    <div class="container">
+        <p class="trusted-label">Built for service businesses that need leads and follow-up.</p>
+    </div>
+</section>
+
+<!-- Main Features Section -->
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Everything you need to grow online</h2>
+        <p class="section-subtitle">A clean marketing site plus the tools to capture and convert inbound demand.</p>
+        
+        <div class="features-grid-large features-grid-3-2">
+            <div class="feature-card-large slide-in-left">
+                <div class="feature-icon-large"><i class="fas fa-globe"></i></div>
+                <h3>Fast, Modern Websites</h3>
+                <p>Mobile-first marketing sites that convert. SEO-optimized with clear CTAs, connected to your custom domain, and built for speed.</p>
+                <a href="/services#websites" class="feature-link">Learn more <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="feature-card-large slide-in-left delay-1">
+                <div class="feature-icon-large"><i class="fas fa-file-alt"></i></div>
+                <h3>Lead Capture Forms</h3>
+                <p>Embedded forms that collect name, phone, email, and project details — with automatic emails and a lead log.</p>
+                <a href="/services#forms" class="feature-link">Learn more <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="feature-card-large slide-in-left delay-2">
+                <div class="feature-icon-large"><i class="fas fa-sms"></i></div>
+                <h3>Automated Lead SMS</h3>
+                <p>Instant SMS confirmations plus optional follow-ups — so leads don’t go cold while you’re on a job.</p>
+                <a href="/services#emails" class="feature-link">Learn more <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="features-row-2">
+                <div class="feature-card-large slide-in-left delay-3">
+                    <div class="feature-icon-large"><i class="fas fa-table"></i></div>
+                    <h3>Lead Log + CRM Integration</h3>
+                    <p>Every submission can be saved to a spreadsheet-style log and optionally pushed into your CRM (if you already use one).</p>
+                    <a href="/services#integrations" class="feature-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card-large slide-in-left delay-5">
+                    <div class="feature-icon-large"><i class="fas fa-plug"></i></div>
+                    <h3>CRM Integration</h3>
+                    <p>Connect your site and forms to the CRM you already use. Leads flow into Salesforce, HubSpot, Google Sheets, and more.</p>
+                    <a href="/crm-integration" class="feature-link">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works Section -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="how-it-works-header">
+            <h2 class="section-title">How ez-web works</h2>
+            <p class="section-subtitle">Get your lead capture and warming system running in three steps</p>
+        </div>
+        
+        <div class="steps-container">
+            <div class="step-item fade-in-up">
+                <div class="step-card">
+                    <div class="step-number-wrapper">
+                        <div class="step-number">1</div>
+                        <div class="step-icon"><i class="fas fa-mouse-pointer"></i></div>
+                    </div>
+                    <h3>Capture leads</h3>
+                    <p>Visitors fill out your embedded form on your SEO-optimized website. Contact is created instantly and automations trigger.</p>
+                </div>
+                <div class="step-connector">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            <div class="step-item fade-in-up delay-1">
+                <div class="step-card">
+                    <div class="step-number-wrapper">
+                        <div class="step-number">2</div>
+                        <div class="step-icon"><i class="fas fa-paper-plane"></i></div>
+                    </div>
+                    <h3>Reply fast automatically</h3>
+                    <p>An immediate SMS confirmation is sent, and you can add optional follow-ups.</p>
+                </div>
+                <div class="step-connector">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            <div class="step-item fade-in-up delay-2">
+                <div class="step-card">
+                    <div class="step-number-wrapper">
+                        <div class="step-number">3</div>
+                        <div class="step-icon"><i class="fas fa-chart-line"></i></div>
+                    </div>
+                    <h3>Track every lead</h3>
+                    <p>Each submission is logged, emailed, and can be routed into a spreadsheet or CRM if you have one.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% set seo_section_class = 'section' %}
+{% include "partials/seo_teaser_section.html" %}
+
+<!-- Final CTA -->
+<section class="section">
+    <div class="container">
+        <div class="final-cta-box">
+            <h2>Ready to get started?</h2>
+            <p>Schedule a personalized demo with our team to see how ez-web can transform your lead capture and warming process.</p>
+            <div class="hero-buttons">
+                <a href="/book-call" class="btn btn-primary">Book a sales call</a>
+                <a href="/book-call" class="btn btn-secondary">Book a Call</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% set cta_title = 'Ready to get started?' %}
+{% set cta_subtitle = "Book a call and we'll align on what you need." %}
+{% include "partials/cta_section.html" %}
+{% endblock %}

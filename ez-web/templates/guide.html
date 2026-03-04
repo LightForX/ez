@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website & Lead Capture Guide — ez-web</title>
+    <meta name="description" content="Free guide: Do's and Don'ts for service businesses — websites that convert, lead capture, SEO, and Google Ads.">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #1e293b;
+            background: #f8fafc;
+            padding: 2rem 1rem;
+        }
+        .guide {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 3rem 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+        }
+        .guide-header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        .guide-logo {
+            width: 80px;
+            height: auto;
+            margin-bottom: 1rem;
+        }
+        .guide-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 0.5rem;
+            line-height: 1.3;
+        }
+        .guide-subtitle {
+            font-size: 1rem;
+            color: #64748b;
+        }
+        .guide-intro {
+            font-size: 1rem;
+            color: #475569;
+            margin-bottom: 2rem;
+        }
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #1e40af;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+        .dos-donts { display: flex; gap: 1.5rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+        .dos, .donts { flex: 1; min-width: 260px; }
+        .dos h3 { color: #15803d; font-size: 0.9rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.75rem; }
+        .donts h3 { color: #b91c1c; font-size: 0.9rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.75rem; }
+        .dos ul, .donts ul { list-style: none; }
+        .dos li, .donts li { padding: 0.35rem 0; padding-left: 1.25rem; position: relative; font-size: 0.9375rem; }
+        .dos li::before { content: "✓"; position: absolute; left: 0; color: #15803d; font-weight: 700; }
+        .donts li::before { content: "✗"; position: absolute; left: 0; color: #b91c1c; font-weight: 700; }
+        .guide-cta {
+            margin-top: 2.5rem;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+            border-radius: 12px;
+            border: 1px solid #bfdbfe;
+            text-align: center;
+        }
+        .guide-cta p { margin-bottom: 1rem; font-size: 1rem; color: #1e40af; font-weight: 600; }
+        .guide-cta a {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: #1d4ed8;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 8px;
+        }
+        .guide-footer {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.875rem;
+            color: #64748b;
+            text-align: center;
+        }
+        .guide-footer a { color: #1d4ed8; text-decoration: none; }
+        .guide-save-pdf { display: block; }
+        @media print {
+            body { background: #fff; padding: 0; }
+            .guide { box-shadow: none; padding: 2rem; }
+            .guide-cta a { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .guide-save-pdf { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="guide">
+        <header class="guide-header">
+            <img src="{{ url_for('static', filename='images/ez.png') }}" alt="ez-web" class="guide-logo">
+            <h1 class="guide-title">Website & Lead Capture: Do's and Don'ts for Service Businesses</h1>
+            <p class="guide-subtitle">A free guide from ez-web</p>
+        </header>
+
+        <p class="guide-intro">
+            Your website should work for you: capture leads, build trust, and support SEO and paid ads. This guide gives you simple do's and don'ts so you can avoid common mistakes and get a site that converts.
+        </p>
+
+        <h2>1. Your Website</h2>
+        <div class="dos-donts">
+            <div class="dos">
+                <h3>Do</h3>
+                <ul>
+                    <li>Make it mobile-first — most visitors are on phones</li>
+                    <li>Use one clear primary action per page (e.g. “Book a call” or “Get a quote”)</li>
+                    <li>Keep load times fast — speed affects SEO and conversions</li>
+                    <li>Use a custom domain and keep branding consistent</li>
+                    <li>Put your main offer and CTA above the fold</li>
+                </ul>
+            </div>
+            <div class="donts">
+                <h3>Don't</h3>
+                <ul>
+                    <li>Clutter the page with too many competing CTAs</li>
+                    <li>Hide contact or booking behind multiple clicks</li>
+                    <li>Ignore mobile — a desktop-only site loses leads</li>
+                    <li>Skip hosting and security (use HTTPS)</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>2. Lead Capture Forms</h2>
+        <div class="dos-donts">
+            <div class="dos">
+                <h3>Do</h3>
+                <ul>
+                    <li>Keep forms short — name, email, phone, and a short message</li>
+                    <li>Send every lead to your CRM or spreadsheet so you can follow up</li>
+                    <li>Use a clear, benefit-focused CTA (“Get my free call”, “Request a quote”)</li>
+                    <li>Add a short privacy line (“No spam, ever”) to build trust</li>
+                </ul>
+            </div>
+            <div class="donts">
+                <h3>Don't</h3>
+                <ul>
+                    <li>Ask for more fields than you need — longer forms get fewer submissions</li>
+                    <li>Let leads sit in a black hole — route them somewhere you’ll act on</li>
+                    <li>Use vague buttons like “Submit” — say what happens next</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>3. SEO (Search)</h2>
+        <div class="dos-donts">
+            <div class="dos">
+                <h3>Do</h3>
+                <ul>
+                    <li>Use a sitemap and proper meta titles and descriptions</li>
+                    <li>Keep NAP (name, address, phone) consistent on the site</li>
+                    <li>Use one H1 per page and clear heading hierarchy</li>
+                    <li>Make the site crawlable and fast so Google can index it well</li>
+                </ul>
+            </div>
+            <div class="donts">
+                <h3>Don't</h3>
+                <ul>
+                    <li>Ignore technical SEO — Google needs structure it can read</li>
+                    <li>Duplicate the same title or description on every page</li>
+                    <li>Forget local SEO if you serve a geographic area</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>4. Google Ads & Paid Traffic</h2>
+        <div class="dos-donts">
+            <div class="dos">
+                <h3>Do</h3>
+                <ul>
+                    <li>Send traffic to a page that matches the ad (same offer, same CTA)</li>
+                    <li>Use a site that’s pixel- and conversion-tracking ready</li>
+                    <li>Keep CTAs above the fold and mobile-friendly</li>
+                    <li>Use clear headlines and structure so Google can use your content for ad copy</li>
+                </ul>
+            </div>
+            <div class="donts">
+                <h3>Don't</h3>
+                <ul>
+                    <li>Send paid traffic to a generic homepage with no clear offer</li>
+                    <li>Skip conversion tracking — you need to know what’s working</li>
+                    <li>Use a slow or non-mobile page as your landing page</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>5. Conversion & Trust</h2>
+        <div class="dos-donts">
+            <div class="dos">
+                <h3>Do</h3>
+                <ul>
+                    <li>State what happens next (“We’ll reply within 24 hours”)</li>
+                    <li>Use trust cues — SSL, clear contact info, optional reviews</li>
+                    <li>Make the main CTA a single, prominent button or link</li>
+                    <li>Test on real devices — especially phones</li>
+                </ul>
+            </div>
+            <div class="donts">
+                <h3>Don't</h3>
+                <ul>
+                    <li>Leave visitors guessing what to do next</li>
+                    <li>Use too many pop-ups or distractions before they can act</li>
+                    <li>Forget to follow up on leads — speed matters</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="guide-cta">
+            <p>Want a website built to convert — with lead capture, SEO, and Google Ads in mind?</p>
+            <a href="{{ url_for('book_call') }}">Book a free 15‑min strategy call</a>
+        </div>
+
+        <p class="guide-save-pdf" style="font-size: 0.875rem; color: #64748b; margin-top: 2rem; text-align: center;">Save as PDF: use your browser’s Print menu and choose “Save as PDF” or “Print to PDF”.</p>
+        <footer class="guide-footer">
+            <p><strong>ez-web</strong> — Websites, lead capture, and follow-up for service businesses.</p>
+            <p><a href="{{ url_for('home') }}">ez-web.com</a> · <a href="{{ url_for('book_call') }}">Book a call</a></p>
+        </footer>
+    </div>
+</body>
+</html>

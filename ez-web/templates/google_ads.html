@@ -1,0 +1,194 @@
+{% extends "base.html" %}
+
+{% block title %}Google Ads & Your Website - ez-web{% endblock %}
+{% block meta_description %}Our websites are built so you can run Google Ads effectively — conversion-ready structure, tracking setup, and clear CTAs that align with your campaigns.{% endblock %}
+
+{% block content %}
+<!-- Hero -->
+<section class="google-ads-hero">
+    <div class="google-ads-hero-bg" aria-hidden="true"></div>
+    <div class="hero-wave-bottom" aria-hidden="true"></div>
+    <div class="container google-ads-container">
+        <div class="google-ads-hero-inner">
+            <span class="google-ads-hero-pill"><i class="fas fa-ad"></i> Google Ads</span>
+            <h1 class="google-ads-hero-title">Our Setup Helps You Run Google Ads</h1>
+            <p class="google-ads-hero-subtitle">We build websites that are ready for paid traffic: conversion tracking–ready, clear CTAs, and SEO so your ads and landing pages stay aligned. When you’re ready to run Google Ads, your site is built to convert.</p>
+        </div>
+    </div>
+</section>
+
+<!-- How we're built for Google Ads -->
+<section class="section google-ads-main">
+    <div class="container google-ads-container">
+        <h2 class="google-ads-section-title">Built for Conversion &amp; Google Ads</h2>
+        <p class="google-ads-section-intro">Every site we build is designed so you can add your pixel and run campaigns without reworking the site. Structure, speed, and CTAs match what Google looks for in landing pages.</p>
+        <div class="google-ads-grid">
+            <div class="google-ads-item">
+                <span class="google-ads-item-icon"><i class="fas fa-code" aria-hidden="true"></i></span>
+                <h3>Pixel- &amp; tracking-ready</h3>
+                <p>Standard conversion points and clean markup so you can add Google Ads conversion tracking or Google Tag without custom dev work.</p>
+            </div>
+            <div class="google-ads-item">
+                <span class="google-ads-item-icon"><i class="fas fa-search" aria-hidden="true"></i></span>
+                <h3>SEO that supports ads</h3>
+                <p>Sitemaps, meta, and clear on-page content so Google (and tools like Automatically Created Assets) can use your site to generate relevant ad copy.</p>
+            </div>
+            <div class="google-ads-item">
+                <span class="google-ads-item-icon"><i class="fas fa-mouse-pointer" aria-hidden="true"></i></span>
+                <h3>Clear CTAs</h3>
+                <p>Prominent “Book a call” or “Get a quote” above the fold so your ad message and landing page match — better Quality Score and conversions.</p>
+            </div>
+            <div class="google-ads-item">
+                <span class="google-ads-item-icon"><i class="fas fa-mobile-alt" aria-hidden="true"></i></span>
+                <h3>Mobile-first &amp; fast</h3>
+                <p>Mobile-friendly layout and performance so your landing page experience stays strong for every click.</p>
+            </div>
+        </div>
+        <div class="google-ads-close">
+            <p>When you get the right website from us, it’s ready to use for ads on Google. We handle the foundation; you add your pixel and run your campaigns.</p>
+            <a href="/book-call" class="btn btn-primary">Book a call</a>
+        </div>
+    </div>
+</section>
+
+{% set cta_title = 'Ready for a site built to run Google Ads?' %}
+{% set cta_subtitle = 'Book a call to discuss your website and conversion setup.' %}
+{% include "partials/cta_section.html" %}
+
+<style>
+/* —— Google Ads page: service-focused, professional, wider —— */
+.google-ads-container { max-width: 960px; margin-left: auto; margin-right: auto; }
+.google-ads-hero {
+    position: relative;
+    padding: 72px 0 64px;
+    color: #fff;
+    overflow: hidden;
+}
+.google-ads-hero-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #1a7fe8 0%, var(--primary-blue) 45%, var(--primary-blue-dark) 100%);
+    z-index: 0;
+}
+.google-ads-hero-bg::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(255,255,255,0.06) 0%, transparent 50%);
+    z-index: 1;
+}
+.google-ads-hero .container { position: relative; z-index: 2; }
+.google-ads-hero-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+}
+.google-ads-hero-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.google-ads-hero-title {
+    font-size: clamp(26px, 3.5vw, 38px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+    margin-bottom: 16px;
+    text-shadow: 0 1px 16px rgba(0,0,0,0.1);
+}
+.google-ads-hero-subtitle {
+    font-size: 16px;
+    line-height: 1.55;
+    opacity: 0.95;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.google-ads-main { padding-top: 56px; padding-bottom: 56px; }
+.google-ads-section-title {
+    font-size: clamp(20px, 2.5vw, 24px);
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+    text-align: center;
+}
+.google-ads-section-intro {
+    max-width: 640px;
+    margin: 0 auto 40px;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--text-secondary);
+}
+.google-ads-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-bottom: 48px;
+}
+.google-ads-item {
+    background: var(--bg-white);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 24px 20px;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.04);
+}
+.google-ads-item-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: rgba(30, 144, 255, 0.08);
+    color: var(--primary-blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+.google-ads-item h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+.google-ads-item p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    margin: 0;
+}
+.google-ads-close {
+    text-align: center;
+    padding-top: 32px;
+    border-top: 1px solid var(--border-color);
+    max-width: 560px;
+    margin: 0 auto;
+}
+.google-ads-close p {
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--text-secondary);
+    margin-bottom: 20px;
+}
+.google-ads-close .btn { text-decoration: none; }
+
+@media (max-width: 900px) {
+    .google-ads-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+    .google-ads-hero { padding: 56px 0 48px; }
+    .google-ads-grid { grid-template-columns: 1fr; gap: 16px; margin-bottom: 36px; }
+    .google-ads-main { padding-top: 40px; padding-bottom: 40px; }
+    .google-ads-close { padding-top: 24px; }
+}
+</style>
+{% endblock %}

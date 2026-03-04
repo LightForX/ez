@@ -1,0 +1,293 @@
+{% extends "base.html" %}
+
+{% block title %}Automations & Workflows - ez-web{% endblock %}
+{% block meta_description %}Optional automations that sit on top of your website and CRM: missed call text-back, status-based follow-ups, and Google review SMS sequences. Custom workflows scoped on the pricing call.{% endblock %}
+
+{% block content %}
+<section class="auto-hero">
+    <div class="auto-hero-wave" aria-hidden="true"></div>
+    <div class="auto-hero-inner">
+        <h1 class="auto-hero-title">Automations &amp;<br>workflows</h1>
+        <p class="auto-hero-dek">Optional add-ons that run on top of your site and CRM. Missed calls get a text. Completed jobs get a review ask. You stay in control; we handle the follow-through.</p>
+    </div>
+</section>
+
+<section class="auto-content">
+    <div class="auto-content-inner">
+        <div class="auto-bento">
+            <article class="auto-block auto-block-featured">
+                <span class="auto-block-num">01</span>
+                <div class="auto-block-icon"><i class="fas fa-phone-slash"></i></div>
+                <h2 class="auto-block-title">Missed call text-back</h2>
+                <p class="auto-block-text">When a lead calls and you can’t pick up, we send a short branded SMS a few minutes later — apology, reply option, and a link to book. Personal feel, zero manual work; fewer hot leads slip away.</p>
+            </article>
+
+            <article class="auto-block">
+                <span class="auto-block-num">02</span>
+                <div class="auto-block-icon"><i class="fas fa-arrow-rotate-right"></i></div>
+                <h2 class="auto-block-title">Status-based follow-ups</h2>
+                <p class="auto-block-text">SMS sequences tied to your CRM or Sheet — e.g. “New lead”, “Estimate sent”, “Job completed”. You set timing and copy once; we handle the reminders so leads don’t go cold.</p>
+            </article>
+
+            <article class="auto-block">
+                <span class="auto-block-num">03</span>
+                <div class="auto-block-icon"><i class="fas fa-star"></i></div>
+                <h2 class="auto-block-title">Google review follow-ups</h2>
+                <p class="auto-block-text">After a job is marked complete, we send a thank-you SMS with a link to your Google review page, plus one or two gentle reminders if they don’t click. More 5-star reviews, no chasing.</p>
+            </article>
+
+            <article class="auto-block auto-block-wide">
+                <span class="auto-block-num">04</span>
+                <div class="auto-block-icon"><i class="fas fa-plug"></i></div>
+                <h2 class="auto-block-title">Works with your stack</h2>
+                <p class="auto-block-text">HubSpot, Google Sheets, or your CRM. No new dashboard — automations plug into your pipeline and trigger off the fields you already update.</p>
+            </article>
+
+            <article class="auto-block auto-block-wide">
+                <span class="auto-block-num">05</span>
+                <div class="auto-block-icon"><i class="fas fa-layer-group"></i></div>
+                <h2 class="auto-block-title">Start simple, then layer on</h2>
+                <p class="auto-block-text">We typically start with missed-call + review follow-up, then add more workflows as you see results. You control timing, wording, and who receives each message.</p>
+            </article>
+        </div>
+
+        <div class="auto-foot">
+            <p>Need more advanced workflows (payments, renewals, internal alerts, multi-step sequences)? We scope and price custom automations on your <a href="/pricing">pricing &amp; payment</a> call.</p>
+        </div>
+    </div>
+</section>
+
+<section class="dashboard-cta">
+    <div class="dashboard-cta-bg" aria-hidden="true"></div>
+    <div class="dashboard-cta-wave" aria-hidden="true"></div>
+    <div class="container">
+        <div class="dashboard-cta-inner">
+            <h2 class="dashboard-cta-title">Make sure no lead or review slips through</h2>
+            <p class="dashboard-cta-subtitle">Book a call and we’ll map out a simple automation plan on top of your ez-web site. Custom workflows are scoped on the pricing call.</p>
+            <div class="dashboard-cta-buttons">
+                <a href="/book-call" class="btn btn-primary dashboard-cta-btn-primary">Book a Call</a>
+                <a href="/pricing" class="btn btn-secondary dashboard-cta-btn-secondary">View Pricing</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+/* —— Automations: top + content use site colors; bottom CTA left as-is —— */
+
+/* Hero: consistent with site (blue gradient, wave, same title font as other pages) */
+.auto-hero {
+    position: relative;
+    padding: clamp(72px, 12vw, 120px) 24px 80px;
+    background: linear-gradient(135deg, #1a7fe8 0%, var(--primary-blue) 45%, var(--primary-blue-dark) 100%);
+    color: #fff;
+    overflow: hidden;
+}
+.auto-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(255,255,255,0.08) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: 1;
+}
+.auto-hero-wave {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 80px;
+    z-index: 2;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath fill='%23ffffff' d='M0,64 C360,120 720,0 1080,64 C1260,96 1380,96 1440,64 L1440,120 L0,120 Z'/%3E%3C/svg%3E") no-repeat bottom center;
+    background-size: 100% 100%;
+}
+.auto-hero-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 3;
+    text-align: center;
+}
+.auto-hero-title {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Inter', 'Helvetica Neue', sans-serif;
+    font-size: clamp(36px, 5vw, 52px);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    color: #fff;
+    margin: 0 0 20px 0;
+    text-shadow: 0 2px 24px rgba(0,0,0,0.15);
+}
+.auto-hero-dek {
+    font-size: 19px;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.92);
+    margin: 0;
+    font-weight: 400;
+}
+
+.auto-content {
+    padding: clamp(56px, 8vw, 80px) 24px;
+    background: var(--bg-white);
+}
+.auto-content-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Bento grid: 1 featured large, 2 small, then 2 wide — site colors */
+.auto-bento {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    gap: 20px;
+}
+.auto-block {
+    background: var(--bg-white);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 28px 24px;
+    position: relative;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+.auto-block:hover {
+    border-color: var(--primary-blue-light);
+    box-shadow: 0 8px 30px rgba(30, 144, 255, 0.1);
+}
+.auto-block-featured {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    padding: 32px 28px;
+    display: flex;
+    flex-direction: column;
+}
+.auto-block-featured .auto-block-title {
+    font-size: 22px;
+}
+.auto-block-featured .auto-block-text {
+    font-size: 16px;
+    flex: 1;
+}
+.auto-block-num {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    color: var(--text-light);
+    margin-bottom: 12px;
+    display: block;
+}
+.auto-block-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(30, 144, 255, 0.1);
+    color: var(--primary-blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+.auto-block-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 10px 0;
+    line-height: 1.3;
+}
+.auto-block-text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin: 0;
+}
+.auto-block-wide {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+    align-items: start;
+}
+.auto-block-wide .auto-block-num {
+    grid-row: 1;
+}
+.auto-block-wide .auto-block-icon {
+    grid-row: 2;
+}
+.auto-block-wide .auto-block-title {
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: -2px;
+}
+.auto-block-wide .auto-block-text {
+    grid-column: 2;
+    grid-row: 2;
+}
+.auto-block-wide .auto-block-num,
+.auto-block-wide .auto-block-icon {
+    grid-column: 1;
+}
+
+.auto-foot {
+    margin-top: 48px;
+    padding-top: 32px;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+}
+.auto-foot p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin: 0;
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.auto-foot a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 600;
+}
+.auto-foot a:hover {
+    text-decoration: underline;
+}
+
+/* CTA: same as rest of site (blue gradient, wave, two buttons) */
+.dashboard-cta { position: relative; padding: 88px 0 80px; color: #fff; overflow: hidden; }
+.dashboard-cta-bg { position: absolute; inset: 0; background: linear-gradient(135deg, #1a7fe8 0%, var(--primary-blue) 45%, var(--primary-blue-dark) 100%); z-index: 0; }
+.dashboard-cta-wave { position: absolute; top: -1px; left: 0; right: 0; height: 80px; z-index: 2; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath fill='%23ffffff' d='M0,64 C360,0 720,80 1080,64 C1260,56 1380,72 1440,64 L1440,0 L0,0 Z'/%3E%3C/svg%3E") no-repeat top center; background-size: 100% 100%; }
+.dashboard-cta .container { position: relative; z-index: 3; }
+.dashboard-cta-inner { max-width: 900px; margin: 0 auto; text-align: center; }
+.dashboard-cta-title { font-size: clamp(32px, 4vw, 48px); font-weight: 700; margin-bottom: 20px; text-shadow: 0 2px 24px rgba(0,0,0,0.15); }
+.dashboard-cta-subtitle { font-size: 20px; line-height: 1.7; opacity: 0.95; margin-bottom: 40px; }
+.dashboard-cta-buttons { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+.dashboard-cta-btn-primary { padding: 18px 40px; font-size: 18px; font-weight: 600; background: white; color: var(--primary-blue); box-shadow: 0 8px 24px rgba(0,0,0,0.2); text-decoration: none; border-radius: 8px; transition: transform 0.2s, box-shadow 0.2s; }
+.dashboard-cta-btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(0,0,0,0.3); }
+.dashboard-cta-btn-secondary { padding: 18px 40px; font-size: 18px; font-weight: 600; background: rgba(255,255,255,0.2); color: white; border: 2px solid white; text-decoration: none; border-radius: 8px; transition: background 0.2s, transform 0.2s; }
+.dashboard-cta-btn-secondary:hover { background: rgba(255,255,255,0.3); transform: translateY(-2px); }
+
+@media (max-width: 700px) {
+    .auto-bento {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+    .auto-block-featured {
+        grid-column: 1;
+        grid-row: auto;
+    }
+    .auto-block-wide {
+        grid-template-columns: 1fr;
+    }
+    .auto-block-wide .auto-block-num,
+    .auto-block-wide .auto-block-icon,
+    .auto-block-wide .auto-block-title,
+    .auto-block-wide .auto-block-text {
+        grid-column: 1;
+        grid-row: auto;
+    }
+    .auto-block-wide .auto-block-icon {
+        margin-bottom: 12px;
+    }
+}
+</style>
+{% endblock %}
